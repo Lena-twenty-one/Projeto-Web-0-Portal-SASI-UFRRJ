@@ -1,0 +1,41 @@
+body{font-family: "Courier New";}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: start;
+    padding: 10px;
+	gap: 50px;
+    border-bottom: 2px solid #333333;
+}
+
+.conteúdo {
+	display: flex;
+	margin-left: 50px;
+	gap: 50px;
+}
+
+.apresentação .novidades{
+	width: 100px;
+	height: 3000px;
+	background-color: #555555;
+	text-align: justify;
+}
+
+.logo-titulo-subtitulo {
+	display: flex;
+}
+
+.titulo-subtitulo {
+	display: flex;
+	flex-direction: column;
+}
+
+.titulo-subtitulo h1 {
+	margin: 10px 0px 0px 0px;
+}
+
+.titulo-subtitulo h3 {
+	margin: 0;
+	text-align: justify;
+}
