@@ -1,14 +1,8 @@
-.conteúdo {
-	display: flex;
-	justify-content: center;
-	margin-top: 2vw;  margin-bottom: 3vw; margin-left: 7vw; margin-right: 7vw;
-	gap: 2vw;
-	max-width: 100%;  width: auto;
-	max-height: 100%; height: auto;
-}
 
 .novidades{
-	border: 0.05vw solid #333333;
+	background-color: #CFDCEF;
+	margin-top: 0	vw; margin-left: 1vw; margin-bottom: 1vw;
+	border: 0.05vw solid #ffffff;
 	width: 30%;	
 }
 
@@ -21,14 +15,23 @@
 	margin-right: auto;
  }
 
+.titulo-novidades{
+	max-width: 100%; width: 90%;
+	margin-left: auto; margin-right: auto;
+}
+
 .texto-novidades{
-	width: 90%;
+	box-sizing: border-box;
+	background-color: #EFF3FA;
+	padding: 1vw;
+	margin-top: 0vw; margin-bottom: 1vw;
 	margin-left: auto; margin-right: auto;
 	text-align: justify;
-	max-width: 100%;
+	max-width: 100%; width: 90%;
 }
 
 .apresentação{
+	margin-top: 0vw; margin-right: 1vw;	margin-bottom: 1vw;
 	width: 70%;
 }
 
@@ -44,18 +47,19 @@
 }
 
 .logo-titulo-subtitulo {
+	background-color: #CFDCEF;
 	display: flex;
 	width: 100%;
 }
 
 .imagem-logo{
-	width: 10%;
-	height: 10%;
+	width: 11%;
+	height: 11%;
 }
 
 .titulo-subtitulo {
 	display: flex;
-	text-align: justify;
+	text-align: center;
 	justify-content: center;
 	flex-direction: column;
 	gap: 0px;
@@ -67,19 +71,43 @@
 }
 
 @media (max-width: 600px) {
-	
-	.texto-apresentação, .texto-novidades{font-size: 8px;}
-	
-    .conteúdo {
-        flex-direction: column;
-        margin: 20px 15px;
-        gap: 25px;
+
+    .imagem-logo {
+        width: 80px;
+        height: auto;
+        max-width: 30%;
+        object-fit: contain;
     }
 
-	.logo-titulo-subtitulo{
+    .logo-titulo-subtitulo {
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin: 0px 0 0;
+        gap: 8px;
+    }
+	
+    .titulo-subtitulo {
 		justify-content: center;
-		
-	}
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .titulo-subtitulo h1 {
+        font-size: 1.6rem;
+        margin: 0;
+    }
+
+    .titulo-subtitulo h3 {
+        text-align: center;
+        font-size: 1rem;
+        margin: 4px 0 0;
+    }	
+
+	.apresentação h1{font-size: 26px;}
+	
+	.texto-novidades{margin-bottom: 25px;}
 	
     .novidades, .apresentação {
         box-sizing: border-box;
