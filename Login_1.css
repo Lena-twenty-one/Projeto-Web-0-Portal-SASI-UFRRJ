@@ -6,7 +6,7 @@
 	flex-direction: row;
 	align-items: center;
 	justify-content: center;	
-	width: 98%;
+	width: 97.65%;
 	margin: 0 auto;
 	gap: 0px;
 }
@@ -30,10 +30,20 @@
 .campo select{width: 10vw; height: 1.5vw; font-size: 0.8vw;}
 .campo label {width: 10vw; height: 1.5vw; font-size: 1vw;}
 .campo input {width: 10vw; height: 1.5vw; font-size: 1vw;}
-.campo button{width: 8vw;  height: 1.5vw; font-size: 1vw;}
+.campo a{     width: 8vw;  height: 1.5vw; font-size: 1vw;
+	text-decoration: none;
+	margin: 0 auto;
+	display: flex; 
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	background-color: #EFEFEF;
+	border: 0.1vw solid #444444;
+	color: #111111;
+	margin-bottom: 1vw;
+}
 
-
-.campo label, .campo input, .campo button, .campo select{
+.campo label, .campo input, .campo select{
 	display: block;
 	box-sizing: border-box;
 	justify-content: center;
@@ -131,7 +141,7 @@
         text-align: left;
     }
 
-    .campo button {
+    .campo a{
         display: block;
         box-sizing: border-box;
         width: 100%;
@@ -140,6 +150,5 @@
         margin-top: 8px;
         padding: 10px;
         font-size: 1rem;
-        cursor: pointer;
     }
 }

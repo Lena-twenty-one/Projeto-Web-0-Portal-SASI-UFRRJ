@@ -6,6 +6,7 @@
 	}
 
 	.conteúdo {
+		background-color: #FFFCF5;
 		box-shadow: 0 0.5vw 1vw #444444;
 		display: flex;
 		justify-content: center;
@@ -16,20 +17,19 @@
 	}
 
 
-
 	header {
 		display: flex;
 		justify-content: space-between;
-		background-color: #384472;
+		background: linear-gradient(180deg, #2F3A60, #3D4A7B);
 		align-items: center;
-		height: 2vw;
+		height: 1vw;
 		padding: 0.25vw;
 		padding-right: 2vw;
 		padding-left: 2vw;
 		gap: 4vw;
-		border-bottom: 0.25vw solid #D99C44;
 		max-width: 100%; width: auto;
 		margin-left: 7vw; margin-right: 7vw;
+		border-bottom: 0.25vw solid #D99C44;
 	}
 
 	header a, header p{
