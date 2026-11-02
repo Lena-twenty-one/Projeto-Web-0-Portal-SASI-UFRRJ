@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<!--------------------------------------------------------------------------------------------------------->
+	<head>
+		<meta charset = "UTF-8">
+		<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+		<title> Página do Participante - SASI UFRRJ </title>
+		 <link rel = "stylesheet" href = "../css/Página_Participante_Inscrição_2.css">
+		 <link rel = "stylesheet" href = "../css/common.css">
+	</head>
+<!--------------------------------------------------------------------------------------------------------->
+	<body>
+	
+		<header>
+			<div class = "ufrrj"> <p> UFRRJ - Universidade Federal Rural do Rio de Janeiro </p> </div>
+			<div class = "botões">
+				<a href="Página_Inicial_0.html">Sair</a>
+			</div>
+		</header>
+	
+		<div class = "conteúdo">
+		
+			<div class = "painel-esquerda">
+				<a href = "Página_Participante_Visão_Geral_2.html"> Visão Geral </a> <br>
+				<a href = "Página_Participante_Programação_2.html"> Programação </a> <br>
+				<a> Inscrições </a> <br>
+				<a href = "Página_Participante_Materiais_2.html"> Materiais</a>
+			</div>
+		
+			<div class = "painel-direita">
+				<div class = "inscrição">
+					<h2> Inscrição em eventos: </h2>
+							
+					<form>
+					<div class="opções">
+						<label for="acesso">Selecione o tipo de atividade:</label>
+						<select id="acesso" required>
+							<option value="" disabled selected>...</option>
+							<option value="1">Palestra</option>
+							<option value="2">Minicurso</option>
+							<option value="3">Oficina</option>
+						</select>
+					</div>
+								
+					<p> Preencha com seus dados: </p>
+					<div class = "campos-inscrição">
+								
+						<label for = "Nome">Nome Completo</label> 
+						<input type = "text" id = "user" placeholder = "" required>
+						<br><br>
+									
+						<label for = "Email">E-mail</label>
+						<input type = "text" id = "user" placeholder = "" required>
+						<br><br>		
+
+						<label for = "Matrícula">Matrícula</label>
+						<input type = "text" id = "user" placeholder = "" required>
+									
+					</div>
+								
+					<div class="lista-eventos">
+						<label for="acesso">Selecione o evento:</label>
+						<select id="acesso" required>
+							<option value="" disabled selected>...</option>
+							<option value="1">Evento 1 - Nome do Evento</option>
+							<option value="2">Evento 2 - Nome do Evento</option>
+							<option value="3">Evento 3 - Nome do Evento</option>
+						</select>
+					</div>
+								
+					<a href="Página_Participante_Visão_Geral_2.html">Confirmar inscrição</a>
+					</form>
+				</div>
+			</div>
+		</div>
+		
+		<footer>
+				<p>Projeto para a disciplina: IC593 - Introdução à Sistemas Web - Turma 01</p>
+		</footer>
+	</body>
+<!--------------------------------------------------------------------------------------------------------->
+</html>

@@ -1,0 +1,119 @@
+
+.novidades{
+	background-color: #CFDCEF;
+	margin-top: 0vw; margin-left: 1vw; margin-bottom: 1vw;
+	width: 30%;	
+}
+
+.imagem-novidades{
+	display: flex;
+	width: 90%;	
+	object-fit: cover;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+ }
+
+.titulo-novidades{
+	max-width: 100%; width: 90%;
+	margin-left: auto; margin-right: auto;
+}
+
+.texto-novidades{
+	box-sizing: border-box;
+	background-color: #EFF3FA;
+	padding: 1vw;
+	margin-top: 0vw; margin-bottom: 1vw;
+	margin-left: auto; margin-right: auto;
+	text-align: justify;
+	max-width: 100%; width: 90%;
+}
+
+.apresentação{
+	margin-top: 0vw; margin-right: 1vw;	margin-bottom: 1vw;
+	width: 70%;
+}
+
+.imagem-apresentação{
+	object-fit: cover;
+	max-width: 100%;  width: 100%;
+	height: 35%;
+}
+
+.texto-apresentação{
+	text-align: justify;
+	width: 100%;
+}
+
+.logo-titulo-subtitulo {
+	background-color: #CFDCEF;
+	display: flex;
+	width: 100%;
+}
+
+.imagem-logo{
+	width: 11%;
+	height: 11%;
+}
+
+.titulo-subtitulo {
+	display: flex;
+	text-align: center;
+	justify-content: center;
+	flex-direction: column;
+	gap: 0px;
+}
+
+.titulo-subtitulo h1, .titulo-subtitulo h3 {
+	margin: 0px;
+	text-align: justify;
+}
+
+@media (max-width: 600px) {
+
+    .imagem-logo {
+        width: 80px;
+        height: auto;
+        max-width: 30%;
+        object-fit: contain;
+    }
+
+    .logo-titulo-subtitulo {
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin: 0px 0 0;
+        gap: 8px;
+    }
+	
+    .titulo-subtitulo {
+		justify-content: center;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .titulo-subtitulo h1 {
+        font-size: 1.6rem;
+        margin: 0;
+    }
+
+    .titulo-subtitulo h3 {
+        text-align: center;
+        font-size: 1rem;
+        margin: 4px 0 0;
+    }	
+
+	.apresentação h1{font-size: 26px;}
+	
+	.texto-novidades{margin-bottom: 25px;}
+	
+    .novidades, .apresentação {
+        box-sizing: border-box;
+		margin-left: auto;
+		margin-right: auto;
+    }
+	
+	.apresentação{order:1; width:90%;}
+	.novidades{order:2; width:75%;}
+}
