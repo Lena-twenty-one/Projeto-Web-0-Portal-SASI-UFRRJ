@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<!--------------------------------------------------------------------------------------------------------->
+	<head>
+	<meta charset = "UTF-8">
+	<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+	<title> Login - SASI UFRRJ </title>
+	<link rel = "stylesheet" href = "../css/Login.css">
+	<link rel = "stylesheet" href = "../css/common.css">
+	</head>
+<!--------------------------------------------------------------------------------------------------------->
+	<body>
+	
+		<header>
+			<div class = "ufrrj"> <p> UFRRJ - Universidade Federal Rural do Rio de Janeiro </p> </div>
+			<div class = "botões">
+				<a href="Página_Inicial.html">Voltar</a>
+				<a href="Cadastro.html">Cadastro</a>
+			</div>
+		</header>
+		
+		<div class = "conteúdo">
+			<div class = "logo-titulo-subtitulo">
+				<img class = "imagem-logo" src = "../imagens/logo-si.png">
+				<div class = "titulo-subtitulo">
+					<h1> SASI - UFRRJ </h1>
+					<h3> Semana Acadêmica de Sistemas de Informação </h3>
+				</div>
+			</div>
+			
+			<div class = "login">
+				<h2> Login </h2>
+				<div class = "campo">
+					<form>
+						<div class="nivel-de-acesso">
+							<label for="acesso">Fazendo login como:</label>
+							<select id="acesso" required>
+								<option value="" disabled selected>Selecione seu acesso</option>
+								<option value="participante">Discente / Participante</option>
+								<option value="palestrante">Palestrante / Ministrante</option>
+								<option value="secretaria">Comissão Organizadora / Secretaria</option>
+							</select>
+						</div>
+						<br>
+						<label for = "Usuário">Usuário</label>
+						<input type = "text" id = "user" placeholder = "" required>
+						<br><br>
+						<label for = "Senha">Senha</label>
+						<input type = "password" id = "pass" placeholder = "" required>
+						<br><br>
+						<a href = "Seletor_Login.html">Entrar</a>
+					</form>
+				</div>
+			</div>
+		</div>
+		
+		<footer>
+				<p>Projeto para a disciplina: IC593 - Introdução à Sistemas Web - Turma 01</p>
+		</footer>
+	</body>
+<!--------------------------------------------------------------------------------------------------------->
+</html>

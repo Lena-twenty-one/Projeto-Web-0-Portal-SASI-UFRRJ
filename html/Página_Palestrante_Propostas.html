@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<!--------------------------------------------------------------------------------------------------------->
+	<head>
+		<meta charset = "UTF-8">
+		<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+		<title> Página do Ministrante - SASI UFRRJ </title>
+		 <link rel = "stylesheet" href = "../css/Página_Palestrante_Propostas.css">
+		 <link rel = "stylesheet" href = "../css/common.css">
+	</head>
+<!--------------------------------------------------------------------------------------------------------->
+	<body>
+	
+		<header>
+			<div class = "ufrrj"> <p> UFRRJ - Universidade Federal Rural do Rio de Janeiro </p> </div>
+			<div class = "botões">
+				<a href="Página_Inicial.html">Sair</a>
+			</div>
+		</header>
+	
+		<div class = "conteúdo">	
+
+			<div class = "painel-esquerda">
+				<a> Propostas </a> <br>
+				<a href = "Página_Palestrante_Materiais.html"> Materiais </a> <br>
+			</div>
+		
+			<div class = "painel-direita">
+				<h2> Página do Palestrante / Ministrante </h2>			
+				<div class = "envios">
+					<div class = "envio-proposta">
+						<h3> Envio de proposta de atividade </h3>
+						<div class = "formulário">
+							<form>
+								<div class = "centro">
+								<label for = "titulo">Título da atividade</label> 
+								<input type = "text" placeholder = "" required>
+								<br>
+								<label>Selecione o tipo de atividade:</label>
+								<select required>
+									<option value="" disabled selected>...</option>
+									<option value="1">Oficina</option>
+									<option value="2">Minicurso</option>
+								</select>
+								<br>
+								</div>
+
+								<div class = "lado-a-lado">
+								<label for = "descrição">Descrição da atividade</label>
+								<textarea cols="30" rows="5" ></textarea>
+																
+								<label for = "requisitos">Pré-requisitos (opcional)</label>
+								<textarea cols="30" rows="5" ></textarea>
+
+								<label for = "infraestrutura">Infraestrutura necessária</label>
+								<textarea cols="30" rows="5" ></textarea>
+								</div>
+								
+								<a href="">Enviar proposta</a>
+							</form>
+						</div>
+					</div>
+				</div>		
+			</div>
+		</div>
+		
+		<footer>
+				<p>Projeto para a disciplina: IC593 - Introdução à Sistemas Web - Turma 01</p>
+		</footer>
+	</body>
+<!--------------------------------------------------------------------------------------------------------->
+</html>
