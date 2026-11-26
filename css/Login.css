@@ -40,10 +40,18 @@
 	justify-content: center;
 	text-align: center;
 	align-items: center;
-	background-color: #EFEFEF;
+	background-color: #568203;
 	border: 0.1vw solid #444444;
-	color: #111111;
+	color: #ffffff;
 	margin-bottom: 1vw;
+    font-weight: bold;
+    border-radius: 2px;
+}
+
+.campo a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
 }
 
 .campo label, .campo input, .campo select{

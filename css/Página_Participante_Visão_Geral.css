@@ -16,8 +16,15 @@
 	border-radius: 2px;
     display: flex;
     color: #ffffff;
-    font-size: 8px;
+    font-size: 15px;
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.painel-esquerda a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
 
 }
 
@@ -72,12 +79,20 @@
 	 gap: 0px;}
 .bloco-direita a{
 	text-decoration: none;
-	color: #2b221a;
+	color: #ffffff;
 	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
 	background-color: #A98403;
 	padding: 5px;
 	border-radius: 2px;
 }
+
+.bloco-direita a:hover{
+	background-color: #A98403;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+
+}
+
 .bloco-esquerda p, .bloco-meio p{
 	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
 }

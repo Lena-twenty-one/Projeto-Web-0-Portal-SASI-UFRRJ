@@ -16,10 +16,19 @@
 	border-radius: 2px;
     display: flex;
     color: #ffffff;
-    font-size: 7px;
+    font-size: 15px;
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 
 }
+
+.painel-esquerda a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+
+}
+
+
 
 .painel-direita{
 	display: flex; flex-direction: column; gap: 1vw;
@@ -48,6 +57,12 @@
 	border: 0.1vw solid #444444;
 	border-radius: 2px;
 	color: #ffffff;
+}
+
+.inscrição a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
 }
 
 .campos-inscrição, .lista-eventos, .opções{

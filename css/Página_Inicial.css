@@ -20,7 +20,8 @@
 .titulo-novidades{
 	max-width: 100%; width: 90%;
 	margin-left: auto; margin-right: auto;
-	font-family: 'Times New Roman', Times, serif ;
+	font-family: 'Times New Roman', Times, serif;
+	font-weight: bold;
 }
 
 .texto-novidades{
@@ -32,7 +33,7 @@
 	text-align: justify;
 	max-width: 100%; width: 90%;
 	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
-	font-size: 7px;
+	font-size: 11px;
 }
 
 .apresentação{
@@ -51,7 +52,7 @@
 	text-align: justify;
 	width: 100%;
 	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
-	font-size: 9px;
+	font-size: 13px;
 
 }
 

@@ -24,7 +24,7 @@
 	margin: auto;
 	gap: 0px;
 	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-	font-size: 8px;
+	font-size: 10x;
 }
 
 .detalhes, .resumo, .objetivos, .pré-requisitos{
@@ -35,12 +35,12 @@
 	padding:0;
 	margin:0;
 	font-family:'Open Sans', 'Helvetica Neue', sans-serif;
-	font-size: 8px;
+	font-size: 12px;
 }
 .resumo h3, .objetivos h3, .pré-requisitos h3{
 	padding-left: 1vw;
 	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-	font-size: 10px;
+	font-size: 11px;
 }
 
 .curriculo{
@@ -53,20 +53,27 @@
 	margin-bottom:0.5vw; 
 	margin-top:0; 
 	font-family: 'Times New Roman', Times, serif;
-	font-size: 10px;
+	font-size: 13px;
 
 }
 .curriculo img{width: 40%; height: 40%; object-fit:cover; border: 0.1vw solid #999999}
-.cartão{display:flex; gap:0.75vw; border: 0.1vw solid #444444; padding: 0.75vw;}
+.cartão{
+	display:flex; 
+	gap:0.75vw; 
+	border: 0.1vw solid #444444;
+	padding: 0.75vw;
+	background-color: #dcd5be;
+}
+
 .cartão-texto h5, .cartão-texto h6{
 	margin:0.25vw;
 	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
-	font-size: 6px;
+	font-size: 11px;
 }
 
 .cartão-texto h4{
 	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-	font-size: 7px;
+	font-size: 12px;
 }
 
 .conteúdo a{width: 8vw;  height: 1.5vw; font-size: 1vw;
@@ -81,6 +88,14 @@
 	color: #ffffff;
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
+
+.conteúdo a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+
+}
+
 
 @media (max-width: 600px){
 .lado-a-lado{display: flex; flex-direction: column;}

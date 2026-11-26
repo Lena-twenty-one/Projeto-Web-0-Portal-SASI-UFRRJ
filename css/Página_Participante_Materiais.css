@@ -16,9 +16,18 @@
 	border-radius: 2px;
     display: flex;
     color: #ffffff;
-    font-size: 7px;
+    font-size: 15px;
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
+
+
+.painel-esquerda a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+
+}
+
 
 .painel-direita{
 	display: flex; flex-direction: column; gap: 1vw;
@@ -34,7 +43,7 @@
 }
 .programação h2{
 	font-family: 'Times New Roman', Times, serif;
-	font-size: 11px;
+	font-size: 13px;
 }
 
 .botão-voltar{
@@ -52,6 +61,14 @@
 	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
+.botão-voltar:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+
+
 .titulo, .bloco{
 	height: 3vw;
 	display: flex;
@@ -66,17 +83,24 @@
 .titulo {background-color: #A98403;}
 .titulo h5, .bloco p, .bloco a{margin-left: auto; margin-right: auto; justify-content:center;}
 .titulo h5{
-	font-size: 8px;
+	font-size: 13px;
 	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
-.bloco p{font-family: 'Open Sans', 'Helvetica Neue', sans-serif; font-size: 9px;}
+.bloco p{font-family: 'Open Sans', 'Helvetica Neue', sans-serif; font-size: 12px;}
 .bloco a{
 	text-decoration: none;
-	color: #2b221a;
+	color: #ffffff;
 	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
 	background-color: #A98403;
-	padding: 5px;
+	padding: 4px;
 	border-radius: 2px;
+}
+
+.bloco a:hover{
+
+	background-color: #A98403;
+	transform: translateY(-2px);
+	box-shadow: 0 5px 10px rgba(0,0,0,0.2);
 }
 
 @media (max-width: 600px){
