@@ -1,5 +1,5 @@
 .painel-esquerda{
-	background-color: #CFDCEF;
+	background-color: #e1d9bf;
 	padding: 1vw;
 	line-height: 2vw;
 	justify-content: left;
@@ -8,13 +8,35 @@
 	width: 10%;
 	margin-left: 1vw;
 }
-.painel-esquerda a{text-decoration: none;}
+.painel-esquerda a{
+	text-decoration: none;
+	background-color: #568203;
+	font-weight: bold;
+    padding: 10px;
+	border-radius: 2px;
+    display: flex;
+    color: #ffffff;
+    font-size: 15px;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+	
+.painel-esquerda a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+
+}
+
+
 
 .painel-direita{
 	display: flex; flex-direction: column; gap: 1vw;
 	margin-right: 1vw;
 	width: 90%
 }
+
+.painel-direita h2{font-family: 'Times New Roman', Times, serif; font-size: 13px;}
 
 .programação{
 	margin-top:1vw; margin-bottom:1vw;
@@ -31,10 +53,18 @@
 	justify-content: center;
 	text-align: center;
 	align-items: center;
-	background-color: #EFEFEF;
+	background-color: #568203;
 	border: 0.1vw solid #444444;
-	color: #111111;
+	color: #ffffff;
 	margin-top: 2vw;
+	border-radius: 2px;
+
+}
+
+.programação a:hover{
+	background-color: #3f6200;
+	transform: translateY(-3px);
+	box-shadow: 0 8px 12px rgba(0,0,0,0.2);
 }
 
 .bloco{
@@ -44,8 +74,36 @@
 	flex-direction: row;
 	align-items: center;
 	justify-content: space-between;
+	padding-top: 3px;
+	background-color: #dcd5be;
+	margin-top: 3px;
 }
-.bloco h5, .bloco p{margin-left: auto; margin-right: auto;}
+
+.bloco1{
+	height: 3vw;
+	border: 0.1vw solid #444444;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 3px;
+	background-color: #A98403;
+	margin-top: 3px;
+
+}
+
+.bloco p{
+	margin-left: auto; margin-right: auto;
+	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 10px;
+}
+.bloco1 h5{
+	margin-left: auto; margin-right: auto;
+	font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+	font-size: 12px;
+}
+
+
 
 @media (max-width: 600px){
 
