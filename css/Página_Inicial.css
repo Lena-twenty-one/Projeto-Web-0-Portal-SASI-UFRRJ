@@ -1,9 +1,10 @@
-.imagem-novidades, .imagem-apresentação{border: 0.1vw solid #999999}
+.imagem-novidades, .imagem-apresentação, .novidades, .logo-titulo-subtitulo{border: 0.1vw solid #444444;}
 
 .novidades{
-	background-color: #CFDCEF;
-	margin-top: 0vw; margin-left: 1vw; margin-bottom: 1vw;
+	background-color: #8C7652;
+	margin-top: 1vw; margin-left: 1vw; margin-bottom: 1vw;
 	width: 30%;	
+	border-radius: 5px;
 }
 
 .imagem-novidades{
@@ -13,26 +14,34 @@
 	display: block;
 	margin-left: auto;
 	margin-right: auto;
+	border-radius: 5px 5px 0 0;
  }
 
 .titulo-novidades{
+	color: #ffffff;
 	max-width: 100%; width: 90%;
 	margin-left: auto; margin-right: auto;
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 1.5vw;
 }
 
 .texto-novidades{
 	box-sizing: border-box;
-	background-color: #EFF3FA;
+	background-color: #CFC3A1;
 	padding: 1vw;
 	margin-top: 0vw; margin-bottom: 1vw;
 	margin-left: auto; margin-right: auto;
 	text-align: justify;
 	max-width: 100%; width: 90%;
+	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 13px;
+	border-radius: 0 0 5px 5px;
 }
 
 .apresentação{
-	margin-top: 0vw; margin-right: 1vw;	margin-bottom: 1vw;
+	margin-top: 1vw; margin-right: 1vw;	margin-bottom: 1vw;
 	width: 70%;
+	font-family: 'Times New Roman', Times, serif;
 }
 
 .imagem-apresentação{
@@ -44,20 +53,22 @@
 .texto-apresentação{
 	text-align: justify;
 	width: 100%;
+	font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 13px;
 }
 
 .logo-titulo-subtitulo {
-	background-color: #CFDCEF;
+	background-color: #8C7652;
 	display: flex;
-	width: 100%;
+	width: auto;
+	border-radius: 100px;
+	padding: 0.5vw;
 }
 
-.imagem-logo{
-	width: 11%;
-	height: 11%;
-}
+.imagem-logo{width: 11%; height: 11%;}
 
 .titulo-subtitulo {
+	color: #ffffff;
 	display: flex;
 	text-align: center;
 	justify-content: center;
@@ -65,10 +76,7 @@
 	gap: 0px;
 }
 
-.titulo-subtitulo h1, .titulo-subtitulo h3 {
-	margin: 0px;
-	text-align: justify;
-}
+.titulo-subtitulo h1, .titulo-subtitulo h3{margin: 0px; text-align: justify;}
 
 @media (max-width: 600px) {
 
